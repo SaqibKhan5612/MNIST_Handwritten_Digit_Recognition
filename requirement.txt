@@ -1,0 +1,30 @@
+# ============================================
+# MNIST Handwritten Digit Recognition Project
+# ============================================
+
+
+
+# Description:
+#   A Machine Learning project that recognizes
+#   handwritten digits (0-9) using the MNIST dataset.
+#   Trained using Random Forest Classifier with
+#   96.30% accuracy on 42,000 images.
+#
+# Dataset:
+#   Kaggle - Digit Recognizer Competition
+#   https://www.kaggle.com/competitions/digit-recognizer/data
+
+# ================================================
+# Author   : [Muhammad Saqib ]
+# ===============================================
+
+# Data handling
+pandas==2.2.2
+numpy==1.26.4
+
+# Machine Learning
+scikit-learn==1.4.2
+
+# Visualization
+matplotlib==3.8.4
+seaborn==0.13.2
