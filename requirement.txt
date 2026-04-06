@@ -15,7 +15,7 @@
 #   https://www.kaggle.com/competitions/digit-recognizer/data
 
 # ================================================
-# Author   : [Muhammad Saqib ]
+# Author   : [ Muhammad Saqib ]
 # ===============================================
 
 # Data handling
